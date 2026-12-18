@@ -1,0 +1,16 @@
+{
+  "name": "e2e-headed-chromium-repro",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "pretest": "e2e-web install chromium",
+    "test": "e2e run --headed"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.18.0-nightly-20261218142821",
+    "e2e": "0.27.0-nightly-20261218142821"
+  }
+}
