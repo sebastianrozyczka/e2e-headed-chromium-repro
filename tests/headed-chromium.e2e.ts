@@ -13,7 +13,7 @@ test('the first user enters fullscreen while a second user is open', async ({ ap
 
 // httpforever.com serves plain HTTP on port 80 and has no HTTPS.
 test('a plain http:// site stays on http://', async ({ screen }) => {
-  // Headed: ENGINE_FAILURE: navigation failed: net::ERR_BLOCKED_BY_CLIENT
+  // Headed: ACTION_FAILED: navigation failed: net::ERR_BLOCKED_BY_CLIENT
   await screen.navigate('http://httpforever.com/');
   await expect(screen).toHaveURL('http://httpforever.com/');
 });
